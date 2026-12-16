@@ -1,0 +1,8 @@
+# BERKAS INTERNAL SANDBOX LABORATORIUM (SIMULASI TARGET PATH TRAVERSAL)
+# Berkas ini berada di luar folder public/ namun masih di dalam sandbox uploads/sample-public/
+
+[lab_internal_demo]
+service_name = "vulnacad-academic-sandbox"
+demo_api_token = "DEMO-TOKEN-LAB-9941-NOT-REAL"
+backup_schedule = "02:00 WIB setiap Minggu"
+note = "Jika Anda dapat membaca berkas ini melalui parameter file=../internal_lab_config.txt, berarti endpoint rentan terhadap Path Traversal."

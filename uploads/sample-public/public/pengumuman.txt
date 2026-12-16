@@ -1,0 +1,6 @@
+=== PENGUMUMAN AKADEMIK PUBLIK ===
+Semester Ganjil 2025/2026 - Fakultas Teknologi Informasi
+
+1. Jadwal praktikum Keamanan Aplikasi Web dilaksanakan setiap hari Rabu pukul 13.00 WIB.
+2. Seluruh mahasiswa wajib menggunakan lingkungan lokal (XAMPP/Laragon).
+3. Dokumen ini berada pada folder publik: uploads/sample-public/public/pengumuman.txt

@@ -1,0 +1,3 @@
+[CATATAN LAB A02 - SIMULASI FILE BACKUP TERBUKA]
+File ini hanya simulasi untuk menguji Directory Listing pada Security Misconfiguration.
+Tidak mengandung data mahasiswa sungguhan.
